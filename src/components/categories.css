@@ -1,0 +1,10 @@
+.categories{
+    width: 300px;
+    cursor: pointer;
+    transition: 150ms ease;
+}
+
+.categories:hover{
+    background-color: rgb(115, 115, 167);
+    color: white;
+}
